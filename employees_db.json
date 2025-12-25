@@ -1,0 +1,254 @@
+[
+    {
+        "name": "Смирнов(а) Сергей",
+        "department": "Продажи",
+        "position": "Менеджер",
+        "salary": 62000
+    },
+    {
+        "name": "Смирнов(а) Сергей",
+        "department": "Финансы",
+        "position": "Экономист",
+        "salary": 51000
+    },
+    {
+        "name": "Смирнов(а) Ольга",
+        "department": "HR",
+        "position": "Рекрутер",
+        "salary": 99000
+    },
+    {
+        "name": "Смирнов(а) Елена",
+        "department": "Продажи",
+        "position": "РОП",
+        "salary": 154000
+    },
+    {
+        "name": "Смирнов(а) Дмитрий",
+        "department": "Финансы",
+        "position": "Бухгалтер",
+        "salary": 121000
+    },
+    {
+        "name": "Смирнов(а) Дмитрий",
+        "department": "HR",
+        "position": "Рекрутер",
+        "salary": 115000
+    },
+    {
+        "name": "Смирнов(а) Александр",
+        "department": "Продажи",
+        "position": "РОП",
+        "salary": 193000
+    },
+    {
+        "name": "Смирнов(а) Александр",
+        "department": "HR",
+        "position": "Рекрутер",
+        "salary": 72000
+    },
+    {
+        "name": "Сидоров(а) Сергей",
+        "department": "Финансы",
+        "position": "Экономист",
+        "salary": 159000
+    },
+    {
+        "name": "Сидоров(а) Мария",
+        "department": "Продажи",
+        "position": "РОП",
+        "salary": 51000
+    },
+    {
+        "name": "Сидоров(а) Дмитрий",
+        "department": "Продажи",
+        "position": "Менеджер",
+        "salary": 96000
+    },
+    {
+        "name": "Сидоров(а) Андрей",
+        "department": "IT Департамент",
+        "position": "QA Инженер",
+        "salary": 85000
+    },
+    {
+        "name": "Попов(а) Сергей",
+        "department": "IT Департамент",
+        "position": "QA Инженер",
+        "salary": 74000
+    },
+    {
+        "name": "Попов(а) Ольга",
+        "department": "Финансы",
+        "position": "Экономист",
+        "salary": 175000
+    },
+    {
+        "name": "Попов(а) Ольга",
+        "department": "Финансы",
+        "position": "Экономист",
+        "salary": 149000
+    },
+    {
+        "name": "Попов(а) Мария",
+        "department": "HR",
+        "position": "Рекрутер",
+        "salary": 113000
+    },
+    {
+        "name": "Попов(а) Елена",
+        "department": "IT Департамент",
+        "position": "QA Инженер",
+        "salary": 158000
+    },
+    {
+        "name": "Попов(а) Андрей",
+        "department": "Финансы",
+        "position": "Бухгалтер",
+        "salary": 146000
+    },
+    {
+        "name": "Петров(а) Ольга",
+        "department": "Финансы",
+        "position": "Экономист",
+        "salary": 118000
+    },
+    {
+        "name": "Петров(а) Елена",
+        "department": "HR",
+        "position": "HR-менеджер",
+        "salary": 108000
+    },
+    {
+        "name": "Петров(а) Дмитрий",
+        "department": "Финансы",
+        "position": "Финансовый аналитик",
+        "salary": 154000
+    },
+    {
+        "name": "Петров(а) Андрей",
+        "department": "HR",
+        "position": "HR-менеджер",
+        "salary": 106000
+    },
+    {
+        "name": "Кузнецов(а) Сергей",
+        "department": "Продажи",
+        "position": "РОП",
+        "salary": 148000
+    },
+    {
+        "name": "Кузнецов(а) Елена",
+        "department": "Продажи",
+        "position": "Менеджер",
+        "salary": 76000
+    },
+    {
+        "name": "Кузнецов(а) Дмитрий",
+        "department": "Продажи",
+        "position": "Менеджер",
+        "salary": 190000
+    },
+    {
+        "name": "Кузнецов(а) Дмитрий",
+        "department": "Продажи",
+        "position": "Менеджер",
+        "salary": 117000
+    },
+    {
+        "name": "Кузнецов(а) Анна",
+        "department": "HR",
+        "position": "HR-менеджер",
+        "salary": 167000
+    },
+    {
+        "name": "Иванов(а) Сергей",
+        "department": "IT Департамент",
+        "position": "Backend Разработчик",
+        "salary": 148000
+    },
+    {
+        "name": "Иванов(а) Сергей",
+        "department": "IT Департамент",
+        "position": "QA Инженер",
+        "salary": 112000
+    },
+    {
+        "name": "Иванов(а) Ольга",
+        "department": "Финансы",
+        "position": "Экономист",
+        "salary": 59000
+    },
+    {
+        "name": "Иванов(а) Мария",
+        "department": "IT Департамент",
+        "position": "Backend Разработчик",
+        "salary": 185000
+    },
+    {
+        "name": "Иванов(а) Мария",
+        "department": "IT Департамент",
+        "position": "DevOps",
+        "salary": 150000
+    },
+    {
+        "name": "Иванов(а) Анна",
+        "department": "Продажи",
+        "position": "Аккаунт-менеджер",
+        "salary": 119000
+    },
+    {
+        "name": "Иванов(а) Андрей",
+        "department": "IT Департамент",
+        "position": "Backend Разработчик",
+        "salary": 78000
+    },
+    {
+        "name": "Иванов(а) Александр",
+        "department": "HR",
+        "position": "HR-менеджер",
+        "salary": 167000
+    },
+    {
+        "name": "Васильев(а) Ольга",
+        "department": "IT Департамент",
+        "position": "QA Инженер",
+        "salary": 83000
+    },
+    {
+        "name": "Васильев(а) Мария",
+        "department": "HR",
+        "position": "HR-менеджер",
+        "salary": 94000
+    },
+    {
+        "name": "Васильев(а) Елена",
+        "department": "Финансы",
+        "position": "Финансовый аналитик",
+        "salary": 135000
+    },
+    {
+        "name": "Васильев(а) Анна",
+        "department": "HR",
+        "position": "HR-менеджер",
+        "salary": 92000
+    },
+    {
+        "name": "Васильев(а) Андрей",
+        "department": "IT Департамент",
+        "position": "DevOps",
+        "salary": 50000
+    },
+    {
+        "name": "ААа",
+        "department": "HR",
+        "position": "Тест",
+        "salary": 111
+    },
+    {
+        "name": "БББ",
+        "department": "HR",
+        "position": "Тест",
+        "salary": 222
+    }
+]
